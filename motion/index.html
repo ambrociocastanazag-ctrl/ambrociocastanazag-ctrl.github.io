@@ -64,8 +64,8 @@ h1 .n{display:inline-block;color:var(--sun)}
 .tip{position:absolute;top:7px;left:0;background:#fff;color:var(--ink);font-weight:700;font-size:16px;padding:5px 12px;border-radius:16px;white-space:nowrap;pointer-events:none;animation:nudge 1.4s ease-in-out infinite;transition:opacity .3s}
 .tip.off{opacity:0}
 @keyframes nudge{50%{transform:translateX(10px)}}
-.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
-.tabs button{min-height:52px;border-radius:16px;background:rgba(0,0,0,.22);font-weight:700;line-height:1.15;transition:background .3s,color .3s}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}
+.tabs button{min-height:52px;padding:0 2px;font-size:clamp(14px,4.2vw,17px);border-radius:16px;background:rgba(0,0,0,.22);font-weight:700;line-height:1.15;transition:background .3s,color .3s}
 .tabs small{display:block;font-size:14px;font-weight:500}
 .tabs [aria-pressed=true]{background:#fff;color:var(--ink)}
 .info{margin-top:22px;display:grid;gap:10px}
@@ -139,7 +139,7 @@ footer a{min-height:44px}
   <div class="wrap top"><b>Gabriel Ambrocio</b><a class="btn" href="#contact">Hire me</a></div>
   <div class="wrap g">
     <h1 aria-label="Your app, explained in seconds."><span aria-hidden="true">Your app,</span><span aria-hidden="true">explained in</span><span aria-hidden="true"><em class="n">10</em> <em class="s">seconds.</em></span></h1>
-    <div class="deck" id="deck" role="group" aria-label="Three animated ads. Swipe or use the buttons below."></div>
+    <div class="deck" id="deck" role="group" aria-label="Four animated pieces. Swipe or use the buttons below."></div>
     <div class="play">
       <p class="chap" id="chap"></p>
       <div class="ctl">
@@ -208,6 +208,8 @@ footer a{min-height:44px}
 const MAIL = 'ambrociocastanazag@gmail.com';
 /* Add or remove work here. chap = [second, what happens]. */
 const WORK = [
+  { title:'Showreel', len:22, bg:'#6b1d3a', src:{en:'showreel'}, kind:'One ball, three apps, one shot with no cuts. Latido is a sample brand.',
+    chap:[[0,'One ball drops'],[3,'It climbs a heartbeat'],[6.5,'The stairs were the app'],[9,'The last bar becomes a book'],[10.1,'The ball is the sun on the cover'],[12.4,'The book finds its shelf'],[13.6,'A task gets done'],[17.3,'The phone folds into the ball'],[18.7,'Yours is next']] },
   { title:'Stow', len:10, bg:'#a92f1b', src:{en:'stow'}, kind:'Reading tracker for iPhone. A real app, shown with permission.',
     link:['https://apps.apple.com/us/app/stow-reading-tracker/id6817802218','Stow on the App Store'],
     chap:[[0,'The last pages get logged'],[2,'The progress bar turns into pages'],[3,'The pages close into a book'],[5,'The book finds its shelf'],[6.8,'The bookend becomes the logo']] },
